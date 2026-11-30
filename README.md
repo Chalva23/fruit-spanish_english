@@ -3,13 +3,12 @@
 > Fundamentals Pipeline assignment — Technology-Driven Design, University of Antwerp
 
 ## 1. Component / Challenge Chosen
-<!-- Describe the fundamentals challenge or component this pipeline addresses. What problem does it solve, and why did you pick it? -->
+<!-- Describe the fundamentals challenge or component this pipeline addresses. What problem does it solve, and why did you pick it? --> this pipeline works as a helpful tool for a spanish child that is learning english vocabulary, it knows how to recognise some fruit and the spanish child can use it to learn how to say apple, orange and banana in english, the intefŕface is in spanish and the responses from the machine are in english
 
 ## 2. Model Type: Teachable Machine or Roboflow
 <!-- Delete the option you did not use. -->
 
 - [ ] Teachable Machine
-- [ ] Roboflow
 
 ## 3. Model Files / API Details
 <!--
@@ -18,9 +17,6 @@ tab) and commit the three files (model.json, weights.bin, metadata.json) into
 a /model folder in this repo — see the worksheet for exact steps. Point
 MODEL_URL in script.js at "./model/". Keeping your own copy means your
 interface doesn't depend on Google's hosting staying up.
-Roboflow: do NOT commit your API key. Describe how the key is supplied
-(e.g. prompted client-side, or via config.js, which is gitignored) and link
-the Roboflow project/version used.
 -->
 
 - Model files location: `/model` (Teachable Machine) or API details (Roboflow):
@@ -29,18 +25,18 @@ the Roboflow project/version used.
 ## 4. Known Limitations
 <!-- Be honest — this is graded as documentation quality, not as a penalty. E.g. lighting sensitivity, class confusion, latency, mobile camera issues, etc. -->
 
--
--
--
+- the model confuses apples and oranges
+- it needs good lighting
+- the model confuses a hand with bananas
 
 ## 5. Screenshot / GIF
 <!-- Add an image or GIF of the app running and reference it here. -->
 
-![demo](./demo.gif)
+<img width="1170" height="2137" alt="IMG_2471" src="https://github.com/user-attachments/assets/b28fced2-f839-437a-ad10-a4e10b1f9d60" />
 
 ## 6. Live Demo (GitHub Pages)
 
-**Live link:** https://<username>.github.io/<repo-name>/
+**Live link:** https://chalva23.github.io/fruit-spanish_english/
 
 ## 7. Feedback & Iteration
 <!--
@@ -52,13 +48,14 @@ model in front of someone and see if it actually works for them.
 - Link or reference the commits where that change happened.
 -->
 
-**Who I tested with:**
-**What I was checking (hypothesis):**
-**What I learned:**
-**What I changed as a result:**
+**Who I tested with:** I tested it with my roomates.
+**What I was checking (hypothesis):** If the app was intuitive and easy to use.
+**What I learned:** That is was a good app.
+**What I changed as a result:** I did not change anything. 
 
 ## 8. Development Notes (optional)
 <!-- If you vibe-coded this with an LLM (e.g. Claude Code), briefly note what worked, what it got wrong, and how you fixed it. -->
+everything was correct, i did not need to fix anything, 
 
 ## 9. Add yourself to the class gallery
 
